@@ -1,0 +1,36 @@
+# Bug 01 – Login não é processado enquanto o campo de senha permanece em foco
+
+## Descrição
+
+Após preencher um e-mail e uma senha válidos, o sistema não realiza o login imediatamente. É necessário remover o foco do campo de senha (por exemplo, pressionando **Tab** ou clicando em outra área da tela) para que o botão **Entrar** processe a autenticação.
+
+## Resultado Esperado
+
+Após o preenchimento de credenciais válidas, o sistema deve permitir a autenticação imediatamente ao clicar no botão **Entrar**, independentemente do foco estar no campo de senha.
+
+## Resultado Obtido
+
+O sistema não processa o login enquanto o campo de senha permanece em foco. A autenticação somente ocorre após a perda de foco do campo.
+
+## Passos para Reprodução
+
+1. Acessar a tela de login.
+2. Informar um e-mail válido.
+3. Informar uma senha válida.
+4. Sem pressionar **Tab** ou clicar em outro elemento da tela, clicar no botão **Entrar**.
+5. Observar que o login não é realizado.
+6. Pressionar **Tab** ou clicar fora do campo de senha.
+7. Clicar novamente em **Entrar**.
+8. Observar que a autenticação é realizada.
+
+## Impacto
+
+**Médio** — O problema prejudica a experiência do usuário, pois exige uma interação adicional para concluir o login, podendo causar a impressão de que o sistema não está funcionando corretamente.
+
+## Prioridade
+
+**Média (Medium)**
+
+## Evidências
+
+> Inserir captura de tela ou vídeo demonstrando o comportamento observado.
