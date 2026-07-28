@@ -1,3 +1,4 @@
+
 # Lacrei Saúde – Quality Assurance Documentation
 
 > Comprehensive Quality Assurance documentation for the Lacrei Saúde platform, including manual testing, bug reporting, accessibility, performance, responsiveness, and test automation.
@@ -151,3 +152,7 @@ Quality Assurance | Process Improvement | Test Automation
 
 LinkedIn:
 GitHub:
+=======
+# lacrei-saude-quality-assurance
+QA documentation, functional testing, accessibility, performance and responsiveness validation.
+>>>>>>> e45188b634ed6093e83ada360e2a9dfcb82f751f
