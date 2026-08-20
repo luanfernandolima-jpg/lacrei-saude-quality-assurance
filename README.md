@@ -155,4 +155,3 @@ GitHub:
 =======
 # lacrei-saude-quality-assurance
 QA documentation, functional testing, accessibility, performance and responsiveness validation.
->>>>>>> e45188b634ed6093e83ada360e2a9dfcb82f751f
